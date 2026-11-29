@@ -1,0 +1,6 @@
+name: Something it does not do yet
+description: A feature or an improvement.
+labels: [feature]
+body:
+  - { type: textarea, id: want, attributes: { label: What you want to do, description: "And why it cannot be done now" }, validations: { required: true } }
+  - { type: textarea, id: elsewhere, attributes: { label: How it could work, description: "Other emulators' ways are useful. No comparisons of their quality, please" } }

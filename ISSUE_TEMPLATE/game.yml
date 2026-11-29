@@ -1,0 +1,20 @@
+name: A game does not run as it should
+description: It does not start, stops, looks or sounds wrong, or is slow.
+labels: [game]
+body:
+  - type: markdown
+    attributes:
+      value: Please look for the game in the open and closed issues first. Never attach a game, save, savestate or BIOS, and take names and folders out of logs.
+  - { type: input, id: game, attributes: { label: Game, description: "Its name, and its ID from its page on emuforge.org if it has one" }, validations: { required: true } }
+  - { type: input, id: build, attributes: { label: Build, description: "The commit: run the emulator with --version" }, validations: { required: true } }
+  - { type: input, id: worked, attributes: { label: Last build that worked, description: "The most useful thing a report can have. Leave it empty if you do not know" } }
+  - { type: textarea, id: steps, attributes: { label: Steps, description: "What to do, from starting the emulator", value: "1. \n2. " }, validations: { required: true } }
+  - { type: textarea, id: happened, attributes: { label: What happened, description: "And what you expected" }, validations: { required: true } }
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options: [Every time, Sometimes, Once]
+    validations: { required: true }
+  - { type: input, id: machine, attributes: { label: Machine, description: "System, processor, graphics processor and its driver" }, validations: { required: true } }
+  - { type: textarea, id: more, attributes: { label: Settings and log, description: "Settings that are not the default, and the lines of the log that matter" } }

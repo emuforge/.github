@@ -1,0 +1,13 @@
+name: New emulator
+description: Propose an emulator for another console. Please open it in emuforge/harness.
+labels: [new emulator]
+body:
+  - type: markdown
+    attributes:
+      value: Read [how an emulator is ported](https://github.com/emuforge/harness/blob/main/guides/porting.md) first. The license is checked before any code is written.
+  - { type: input, id: console, attributes: { label: Console }, validations: { required: true } }
+  - { type: input, id: base, attributes: { label: Base, description: "The emulator it would be ported from: address and commit" }, validations: { required: true } }
+  - { type: textarea, id: license, attributes: { label: Its license, description: "As its files say. Name the files you read, and any parts with another license" }, validations: { required: true } }
+  - { type: textarea, id: survey, attributes: { label: Others you looked at, description: "With their licenses, and why this one" }, validations: { required: true } }
+  - { type: textarea, id: tests, attributes: { label: How it can be tested, description: "Test programs and movies, with their licenses" }, validations: { required: true } }
+  - { type: textarea, id: who, attributes: { label: Who will work on it, description: "And what comes first" }, validations: { required: true } }

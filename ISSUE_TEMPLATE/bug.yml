@@ -1,0 +1,7 @@
+name: Something else is wrong
+description: A bug that is not about one game.
+body:
+  - { type: input, id: build, attributes: { label: Build or commit }, validations: { required: true } }
+  - { type: textarea, id: steps, attributes: { label: Steps }, validations: { required: true } }
+  - { type: textarea, id: happened, attributes: { label: What happened, description: "And what you expected" }, validations: { required: true } }
+  - { type: input, id: machine, attributes: { label: Machine, description: "If it matters" } }
