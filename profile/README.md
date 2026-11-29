@@ -127,6 +127,24 @@ asks nothing of their projects, and problems with a port are reported to us.
 [How an emulator is ported](https://github.com/emuforge/harness/blob/main/guides/porting.md)
 has the details.
 
+## How its logo is made
+
+Every emulator's logo is its name, and they look like one family. `emu` is always
+the same, and the console's letters are built from its hardware. In xbemu's, the
+`x` is cut into bars. In nesemu's, `nes` is cut out of the front-loading console,
+and its power light is the foot of the `n`.
+
+- **The hardware inspires it.** Its shape, parts and colours can be used. Its
+  maker's logo, lettering and other branding never are, even when redrawn, and
+  a logo must not look official.
+- **There are three files:** the name, the app's icon and the mark alone. Each
+  has to be clear when it is small.
+- **Several ideas are shown together,** next to the other emulators' logos, and
+  an owner chooses.
+
+[The logo standard](https://github.com/emuforge/harness/blob/main/guides/logos.md)
+has the details.
+
 ## What works, and what is planned
 
 | | |

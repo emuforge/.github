@@ -11,6 +11,10 @@ shows up, or trying a pull request on a game or machine that others do not have.
 - Never post or ask for games, BIOS files, firmware or keys, or say where to
   get them.
 - What is ported or copied needs a license that allows it, and credit.
+- Emulators' logos follow
+  [one standard](https://github.com/emuforge/harness/blob/main/guides/logos.md).
+  Never use a console maker's logo, lettering or other branding, even when it is
+  redrawn.
 - Report problems with our emulators here. Do not take them, or emuforge's
   fixes, questions or proposals, to the projects we port from.
 - Say how you used agents. You answer for what you send, so read it first.
