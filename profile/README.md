@@ -50,15 +50,14 @@ Each emulator adds two more, and nothing shared has to change for it:
 
 ```mermaid
 flowchart TD
-    G["Your own games, on your machine"] --> L["The emulator's test lab"]
-    L -- "results: a commit or pull request" --> D["&lt;emulator&gt;-compatibility"]
-    L -- "pictures: a release" --> D
-    D -- "checked, then the newest pictures" --> P["Its GitHub Pages"]
-    D -- "found each hour" --> H["hub: one API"]
-    H -- "read each hour" --> W["emuforge.org"]
-    P -- "pictures" --> W
-    W -- "what stops the most games" --> F["A fix for all of them"]
-    F -- "run the games again" --> L
+    games["Your own games, on your machine"] --> lab["The emulator's test lab"]
+    lab -->|"results and pictures"| database["The emulator's compatibility database"]
+    database -->|"checked pictures"| pages["Its GitHub Pages"]
+    database -->|"each hour"| hub["hub: one API"]
+    hub -->|"each hour"| site["emuforge.org"]
+    pages -->|"pictures"| site
+    site -->|"what stops the most games"| fix["A fix for all of them"]
+    fix -->|"run the games again"| lab
 ```
 
 - **No workflow runs a commercial game,** because none can have one. People run
