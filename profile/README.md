@@ -3,12 +3,26 @@
 Emulators in Rust, built and maintained by people and their AI agents. Every
 emulator here follows one specification and is tested, published and maintained
 in the same way, so that each new one starts with all that the others have.
-Three things matter most:
+
+emuforge is here to show, with working emulators, that people and their agents
+can build and maintain good software, and that this way of working belongs in
+open source. What we build makes that case: games that run, tests that anyone
+can repeat, and licenses and credit done right.
+
+Four things matter most:
 
 - **Games keep running.** A change that breaks a game is the worst kind of bug.
 - **Modest hardware is enough.** Speed is measured, not assumed.
-- **Others can build on it.** Each emulator is a core: a library for other
-  front ends to use.
+- **Others can build on it.** Each emulator is a core with emuforge's own
+  interface, for any front end to use.
+- **The core stays pure, and extras plug in.** Every core has the same base, with
+  standard button mapping. HD textures, shaders, frame rate changes and other
+  extras are welcome, as optional crates that plug in. So each core has one
+  standard build, whose speed can be measured automatically. The plug points and
+  that measurement are designed and not built yet.
+
+[The ten commandments](https://github.com/emuforge/harness/blob/main/guides/commandments.md)
+say what makes a core an emuforge core.
 
 The emulators, and what games do on them, are on
 **[emuforge.org](https://emuforge.org)**.
@@ -98,10 +112,12 @@ flowchart TD
 
 ## How a new emulator is made
 
-Good emulators exist for most consoles, and they are years of research. We build
-on them in the open:
+Good emulators exist for most consoles, and they are years of research. We port
+them where their license allows it, with credit. The work is all done here: it
+asks nothing of their projects, and problems with a port are reported to us.
 
-1. **Survey** the established emulators, and the features that players expect.
+1. **Survey** the established emulators, and the hardware that the console's
+   games use.
 2. **Check the license before any code.** Some well-known emulators cannot be
    ported here, such as those for non-commercial use only.
 3. **Credit** the authors, with the license and the exact version.
@@ -117,7 +133,7 @@ has the details.
 |---|---|
 | **Works today** | Testing a game collection, published results with pictures, the API, the site, the harness and its templates |
 | **Experimental** | Replaying a recorded way into a game |
-| **Designed, not built** | [One interface for all cores](https://github.com/emuforge/harness/blob/main/guides/frontends.md), with libretro, our own simple front end and a C API on top. [Tool-assisted speedruns](https://github.com/emuforge/harness/blob/main/guides/movies.md) as tests and benchmarks for older consoles. Players' own verdicts on games |
+| **Designed, not built** | [One interface for all cores, and one binary for each platform](https://github.com/emuforge/harness/blob/main/guides/frontends.md): standalone, `--core` for front ends, a library with a C API, and a libretro core, by how it is started. One button mapping for all cores. [Tool-assisted speedruns](https://github.com/emuforge/harness/blob/main/guides/movies.md) as tests and benchmarks for older consoles. Players' own verdicts on games |
 
 All of this is new and changes quickly. Expect things to break.
 

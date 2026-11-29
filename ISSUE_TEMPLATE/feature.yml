@@ -2,5 +2,8 @@ name: Something it does not do yet
 description: A feature or an improvement.
 labels: [feature]
 body:
+  - type: markdown
+    attributes:
+      value: Every core has the same [base](https://github.com/emuforge/harness/blob/main/guides/commandments.md#the-base). Anything else, such as shaders or HD textures, is an [extra](https://github.com/emuforge/harness/blob/main/guides/commandments.md#extras) which is welcome as an optional crate that plugs in. If it needs a new plug point in the core, ask for that.
   - { type: textarea, id: want, attributes: { label: What you want to do, description: "And why it cannot be done now" }, validations: { required: true } }
   - { type: textarea, id: elsewhere, attributes: { label: How it could work, description: "Other emulators' ways are useful. No comparisons of their quality, please" } }
